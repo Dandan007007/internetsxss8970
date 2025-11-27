@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "internetsxss8970",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "8163154b-a8c9-4a6f-b39e-0cffaf14b60d",
+      "database_name": "d1-template-databasefoxnsdns65400.nassavivotin80.shop"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
